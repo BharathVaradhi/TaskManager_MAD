@@ -1,0 +1,20 @@
+<resources>
+
+    <!-- Backgrounds -->
+    <color name="bg">#FDFCFB</color>        <!-- warm soft ivory -->
+    <color name="card">#FFFFFF</color>
+    <color name="border">#E8E3D9</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1C1B29</color>   <!-- deep midnight -->
+    <color name="textSecondary">#6B657A</color> <!-- muted lavender gray -->
+
+    <!-- Accent Colors -->
+    <color name="primary">#6D28D9</color>       <!-- royal purple -->
+    <color name="onPrimary">#FFFFFF</color>
+    <color name="secondary">#D4A373</color>     <!-- soft gold -->
+
+    <!-- Buttons -->
+    <color name="button">#4C1D95</color>        <!-- deep purple -->
+
+</resources>
